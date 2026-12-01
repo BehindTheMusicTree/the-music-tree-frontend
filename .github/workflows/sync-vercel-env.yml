@@ -18,6 +18,7 @@ on:
 
 jobs:
   sync-production:
+    timeout-minutes: 10
     name: Sync to Vercel production
     runs-on: ubuntu-latest
     environment: production
@@ -77,6 +78,7 @@ jobs:
           echo "Production sync done."
 
   sync-staging:
+    timeout-minutes: 10
     name: Sync to Vercel preview (staging)
     runs-on: ubuntu-latest
     environment: staging
