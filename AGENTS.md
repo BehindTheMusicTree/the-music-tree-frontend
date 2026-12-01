@@ -106,4 +106,4 @@ Before relevant work, read the shared rules below. `**/` includes files at the r
 - For `**/*`, read `.agents/rules/sustainable-web.md`.
 - For `**/*`, read `.agents/rules/translation-alignment.md`.
 
-For associated activities such as preparing PRs, consult the relevant rule even without file edits. Edit rule sources and regenerate adapters with [agent-config v1.1.0](https://github.com/BehindTheMusicTree/agent-config): `python3 /path/to/agent-config/scripts/render-project-rules.py . --apply`. Graphify is optional when installed.
+For associated activities such as preparing PRs, consult the relevant rule even without file edits. Edit rule sources and regenerate adapters with [agent-config v1.1.0](https://github.com/BehindTheMusicTree/agent-config-public): `python3 /path/to/agent-config/scripts/render-project-rules.py . --apply`. Graphify is optional when installed.
