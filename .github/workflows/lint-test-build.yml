@@ -13,6 +13,7 @@ concurrency:
 
 jobs:
   lint-test-build:
+    timeout-minutes: 10
     name: Lint, test, and build
     runs-on: ubuntu-latest
     steps:
@@ -46,6 +47,7 @@ jobs:
           BREVO_DOI_REDIRECT_PATH: /newsletter/confirmed
 
   lint:
+    timeout-minutes: 10
     name: Lint Code
     runs-on: ubuntu-latest
     steps:
@@ -68,6 +70,7 @@ jobs:
         run: pnpm lint
 
   test:
+    timeout-minutes: 10
     name: Run Tests
     runs-on: ubuntu-latest
     steps:
@@ -90,6 +93,7 @@ jobs:
         run: pnpm test
 
   build:
+    timeout-minutes: 10
     name: Build Check
     needs: [lint, test]
     runs-on: ubuntu-latest
@@ -118,6 +122,7 @@ jobs:
           BREVO_DOI_REDIRECT_PATH: /newsletter/confirmed
 
   tests-success:
+    timeout-minutes: 10
     name: Tests success
     needs: [test]
     if: always()
