@@ -102,7 +102,6 @@ Before relevant work, read the shared rules below. `**/` includes files at the r
 - For `**/*`, read `.agents/rules/changelog-alignment.md`.
 - For `**/*.tsx`, `**/*.jsx`, read `.agents/rules/external-product-links.md`.
 - For `**/*.ts`, `**/*.tsx`, `**/*.js`, `**/*.jsx`, `**/*.css`, read `.agents/rules/organization-assets-usage.md`.
-- For `**/*`, read `.agents/rules/pr-descriptions.md`.
 - For `**/*`, read `.agents/rules/sustainable-web.md`.
 - For `**/*`, read `.agents/rules/translation-alignment.md`.
 

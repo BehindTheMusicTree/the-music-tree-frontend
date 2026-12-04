@@ -22,12 +22,6 @@
       "**/*.css"
     ]
   },
-  "pr-descriptions": {
-    "source": ".agents/rules/pr-descriptions.md",
-    "paths": [
-      "**/*"
-    ]
-  },
   "sustainable-web": {
     "source": ".agents/rules/sustainable-web.md",
     "paths": [
