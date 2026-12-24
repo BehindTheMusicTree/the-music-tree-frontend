@@ -30,7 +30,7 @@ jobs:
   release-please:
     needs: tag
     if: ${{ !cancelled() && needs.tag.result == 'success' }}
-    uses: BehindTheMusicTree/github-workflows/.github/workflows/release-please.yml@b6b1f3922b06554dceac5fec7e7e5746b9bf7373 # v6.9.0
+    uses: BehindTheMusicTree/github-workflows/.github/workflows/release-please.yml@789ca14c4b85b967d9d97f43948013937e08afb7 # v6.14.0
     with:
       app-id: ${{ vars.RELEASE_PR_APP_ID }}
       # Publishes with no human review: the release PR merges once the required checks pass.
